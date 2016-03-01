@@ -15,14 +15,14 @@ Region Database:
     (BC) British Columbia,0
     (CA) California,1
     (CO) Colorado,0
-    (CT) Conneticut,0
+    (CT) Connecticut,0
     (DE) Delaware,0
     (FL) Florida,0
     (GA) Georgia,0
     (HI) Hawaii,0
     (ID) Idaho,0
     (IL) Illinois,0
-    (IN) Indiana,0
+    (IN) Indiana,1
     (IA) Iowa,0
     (KS) Kansas,0
     (KY) Kentucky,0
@@ -30,25 +30,26 @@ Region Database:
     (ME) Maine,0
     (MA) Massachusetts,0
     (MB) Manitoba,0
-    (MI) Michigan,0
+    (MD) Maryland,0
+    (MI) Michigan,1
     (MN) Minnesota,0
     (MS) Mississippi,0
     (MO) Missouri,0
     (MT) Montana,0
     (NB) New Brunswick,0
     (NE) Nebraska,0
-    (NV) Nevada,0
+    (NV) Nevada,1
     (NH) New Hampshire,0
     (NJ) New Jersey,0
     (NL) Newfoundland and Labrador,0
     (NM) New Mexico,0
     (NS) Nova Scotia,0
     (NT) Northwest Territories,0
-    (NU) Nunavut,0
     (NY) New York,0
     (NC) North Carolina,0
     (ND) North Dakota,0
-    (OH) Ohio,0
+    (NU) Nunavut,0
+    (OH) Ohio,1
     (OK) Oklahoma,0
     (ON) Ontario,0
     (OR) Oregon,0
@@ -64,7 +65,7 @@ Region Database:
     (UT) Utah,0
     (VT) Vermont,0
     (VA) Virginia,0
-    (WA) Washington!,0
+    (WA) Washington,0
     (WV) West Virginia,0
     (WI) Wisconsin,0
     (WY) Wyoming,0
@@ -73,25 +74,29 @@ Region Database:
 SalesReps:
 
     ,,,
-    Brian Blair,brianb@sigmanest.com,513-314-7422,WA:OR:AB:BC:AB
-    Arie Brown,arieb@sigmanest.com,513-335-7432,Southeast RSM
-    Matt Brubaker,mattb@sigmanest.com,513-532-3544,Great Lakes RSM
-    Donnie Dugger,donnie.dugger@sigmanest.com,816-454-0600,MO:KS
-    Jim Elmore,jim.elmore@sigmanest.com,513-214-9269,CA
-    Faber Fields,faber.fields@sigmanest.com,513-430-2973,IN
-    Jennifer Gallagher,jennifer.gallagher@sigmanest.com,847-420-7235,TX
-    Joaquin Gonzales,jaoquin.gonzales@sigmanest.com,513-507-7631,Southwest RAE
-    Andrew Hood,andrew.hood@sigmanest.com,513-415-9764,WI
-    Dan Jacobs,dan.jacobs@sigmanest.com,,
+    Brian Blair,brianb@sigmanest.com,513-314-7422,BC:AB:WA:MT
+    Arie Brown,arieb@sigmanest.com,513-335-7432,GA:LA:TN:AL:MS
+    Matt Brubaker,mattb@sigmanest.com,513-532-3544,IN (N):OH (N)
+    Jason DeGraeve,jason.degraeve@sigmanest.com,519-831-5774,
+    Donnie Dugger,donnie.dugger@sigmanest.com,816-454-0600,KS:MO
+    Jim Elmore,jim.elmore@sigmanest.com,513-214-9269,
+    Faber Fields,faber.fields@sigmanest.com,513-430-2973,IN (S)
+    Jennifer Gallagher,jennifer.gallagher@sigmanest.com,847-420-7235,TX (S)
+    Joaquin Gonzales,jaoquin.gonzales@sigmanest.com,513-507-7631,CA (N):NV (N)
+    Andrew Hood,andrew.hood@sigmanest.com,513-415-9764,WI:MI (UP)
+    Dan Jacobs,dan.jacobs@sigmanest.com,513-674-2141,
     Larsen Kjellman,larsen.kjellman@sigmanest.com,513-218-3570,DE:MD:WV:VA
-    Scott Lindley,scott.lindley@sigmanest.com,513-309-1394,ID:CO:WY:OR
-    Ryan Lustig,ryan.lustig@sigmanest.com,513-508-4271,Northeast RSM
+    Scott Lindley,scott.lindley@sigmanest.com,513-309-1394,OR:ID:UT:CO:WY
+    Ryan Lustig,ryan.lustig@sigmanest.com,513-508-4271,ME:VT:NH:MA:CT:RI:NY:PA
+    Mike Mizak,mike.mizak@sigmanest.com,204-293-9418,
     Albert Otto,albert.otto@sigmanest.com,513-288-2262,MI
-    Jonathan Padial,jonathan.padial@sigmanest.com,513-551-7212,KY:OH
+    Jonathan Padial,jonathan.padial@sigmanest.com,513-551-7212,KY:OH (S)
+    Sylvain Robidoux,sylvain.robidoux@sigmanest.com,438-401-8686,
     Dave Shifo,david.shifo@sigmanest.com,513-316-4791,IA
-    Ethan Swanson,,,
-    Scott Taylor,scott.taylor@sigmanest.com,513-218-9883,TN:NC:SC
-    Steve Ties,steve.ties@sigmanest.com,513-214-9831,MT:SD:ND:NE:AR
+    Scott Taylor,scott.taylor@sigmanest.com,513-218-9883,NC:SC
+    Steve Ties,steve.ties@sigmanest.com,513-214-9831,ND:SD:NE:OK:AR:NM
+    Charlie Vanderzwaag,charlie.vanderzwaag@sigmanest.com,226-971-1093,
     Schalk van Niekerk,schalk.vanniekerk@sigmanest.com,513-317-7293,IL
     Ryan Weymouth,ryan.weymouth@sigmanest.com,513-673-6674,MN
-    Brian Warburton,brian.warburton@sigmanest.com,513-903-7485,TX
+    Brian Warburton,brian.warburton@sigmanest.com,513-903-7485,TX (N)
+    Ethan Wyckoff,ethan.wyckoff@sigmanest.com,513-418-1755,FL
