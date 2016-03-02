@@ -17,9 +17,11 @@ Settings dialog:
 
 *An overview of the buttons on the above screen:*
 - Map File Location textbox: Defines the location of the salesmap file (the location accessed when the Map icon is clicked on the main screen)
-- Edit Regions button & Edit Sales Reps button: When clicked, these buttons pull in the currently-used file for Regions and Sales Reps. Here you can edit these files
+- Edit Regions button & Edit Sales Reps button: When clicked, these buttons pull in the currently-used file for Regions and Sales Reps. Here you can edit these files (the most updated version of these files can be found here: https://github.com/derekantrican/SalesMap/wiki/Most-current-%22databases%22-and-install-instructions)
 - Bugs/Feature Requests/Wiki link: When clicked will direct you to https://github.com/derekantrican/SalesMap/issues/
 - Check for Update link: When clicked will check the version of the program you're running against the most recent release (located at https://github.com/derekantrican/SalesMap/releases)
 - Save button: will save any changes made while on this screen (*Note that for changes to the Regions or Sales Rep file, you will be prompted to restart the program. If "Yes" is selected for "Restart Now?", the program will be restarted for you. If "No" is selected, your changes will not be saved*)
+
+
 
 *If you have any questions about what how anything works, please email derek.antrican@sigmanest.com*
