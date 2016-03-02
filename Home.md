@@ -1,1 +1,5 @@
-Welcome to the SalesMap wiki!
+What is SalesMap?
+
+In SigmaTEK, the problem with the current Sales Map (defining what sales representatives are responsible for what regions) is changed often. Too often. And every revision requires someone to make an entirely new map which takes ages. This program seeks to change that so that AE's always have the most up-to-date contact information for a sales rep for a customer's area.
+
+This program allows you to search for a sales representative by name or by region (each from their own drop-down menu). Each of these will provide the contact information for that/those sales representative(s). This app also allows for easy self-updating (meaning that the user can update the "databases" of their program without ever having to download another version of the program from this repository). If this database information is released, simply copy it from https://github.com/derekantrican/SalesMap/wiki/Most-current-%22databases%22-and-install-instructions and follow the updating instructions. *[This database information will be as up-to-date as possible. If there is ever a discrepency, please let me (Derek Antrican) know so that I might hunt down the correct information]*
