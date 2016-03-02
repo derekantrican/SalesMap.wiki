@@ -1,6 +1,6 @@
 What is SalesMap?
 
-In SigmaTEK, the problem with the current Sales Map (defining what sales representatives are responsible for what regions) is changed often. Too often. And every revision requires someone to make an entirely new map which takes ages. This program seeks to change that so that AE's always have the most up-to-date contact information for a sales rep for a customer's area.
+In SigmaTEK, the problem with the current Sales Map (defining what sales representatives are responsible for what regions) is that it is changed often. Too often. And every revision requires someone to make an entirely new map which takes ages. This program seeks to change that so that AE's always have the most up-to-date contact information for a sales rep for a customer's area.
 
 Currently, if you have to look up a customer's sales rep, this is the process you have to go through:
 
