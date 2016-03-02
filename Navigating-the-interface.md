@@ -21,7 +21,3 @@ Settings dialog:
 - Bugs/Feature Requests/Wiki link: When clicked will direct you to https://github.com/derekantrican/SalesMap/issues/
 - Check for Update link: When clicked will check the version of the program you're running against the most recent release (located at https://github.com/derekantrican/SalesMap/releases)
 - Save button: will save any changes made while on this screen (*Note that for changes to the Regions or Sales Rep file, you will be prompted to restart the program. If "Yes" is selected for "Restart Now?", the program will be restarted for you. If "No" is selected, your changes will not be saved*)
-
-
-
-*If you have any questions about what how anything works, please email derek.antrican@sigmanest.com*
