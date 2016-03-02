@@ -11,7 +11,7 @@ Currently, if you have to look up a customer's sales rep, this is the process yo
 5. Look up that sales rep's contact info
 6. Give it to the customer
 
-With my program, here are the steps:
+With this program, here are the steps:
 
 1. Look in Help Desk for where they are located (if it's not open already)
 2. Select the state/region from the dropdown
