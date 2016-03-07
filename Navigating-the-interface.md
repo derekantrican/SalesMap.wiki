@@ -1,6 +1,6 @@
-Here is a in-depth document on navigating the interface of SalesMap.
+####Here is a in-depth document on navigating the interface of SalesMap.
 
-When you start the program, you will be presented with this screen:
+######When you start the program, you will be presented with this screen:
 
 ![Main Screen](https://i.imgur.com/adLtt2w.png)
 
@@ -12,7 +12,7 @@ When you start the program, you will be presented with this screen:
 - State/Province dropdown: Allows you to search by region name (RESULT: will show sales rep(s) and their contact info along with a picture of that region)
 - Sales Rep Name dropdown: Allows you to search by sales rep name (RESULT: will show that sales rep's contact info, their responsible regions, and a picture of them)
 
-Settings dialog:
+######Settings dialog:
 
 ![Settings Dialog](https://i.imgur.com/TYhUMBH.png)
 
