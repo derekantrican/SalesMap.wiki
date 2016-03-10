@@ -74,7 +74,7 @@ Region Database:
 SalesReps:
 
     ,,,
-    Brian Blair,brianb@sigmanest.com,513-314-7422,BC:AB:WA:MT
+    Brian Blair,brianb@sigmanest.com,513-314-7422,BC:AB:WA:MT:AK
     Arie Brown,arieb@sigmanest.com,513-335-7432,GA:LA:TN:AL:MS
     Matt Brubaker,mattb@sigmanest.com,513-532-3544,IN (N):OH (N)
     Jason DeGraeve,jason.degraeve@sigmanest.com,519-831-5774,ON (N):SK:NT:YT:NU
@@ -82,7 +82,7 @@ SalesReps:
     Jim Elmore,jim.elmore@sigmanest.com,513-214-9269,CA (S):NV(S):AZ
     Faber Fields,faber.fields@sigmanest.com,513-430-2973,IN (S)
     Jennifer Gallagher,jennifer.gallagher@sigmanest.com,847-420-7235,TX (S)
-    Joaquin Gonzales,jaoquin.gonzales@sigmanest.com,513-507-7631,CA (N):NV (N)
+    Joaquin Gonzales,joaquin.gonzales@sigmanest.com,513-507-7631,CA (N):NV (N)
     Andrew Hood,andrew.hood@sigmanest.com,513-415-9764,WI:MI (UP)
     Dan Jacobs,dan.jacobs@sigmanest.com,513-674-2141,HI
     Larsen Kjellman,larsen.kjellman@sigmanest.com,513-218-3570,DE:MD:WV:VA
