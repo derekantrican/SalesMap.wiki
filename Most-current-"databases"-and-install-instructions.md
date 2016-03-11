@@ -7,7 +7,7 @@ In order to do that, you need to open the SalesMap program, click the gear icon 
 Region Database:
 
     ,
-    (AB) Alberta,1
+    (AB) Alberta,0
     (AL) Alabama,0
     (AK) Alaska,0
     (AZ) Arizona,0
