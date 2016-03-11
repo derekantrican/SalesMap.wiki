@@ -19,7 +19,7 @@
 *An overview of the buttons on the above screen:*
 - Map File Location textbox: Defines the location of the salesmap file (the location accessed when the Map icon is clicked on the main screen)
 - Edit Off SMR Email textbox: When clicked, this button will pull in the currently-used canned response email body for Off SMR emails. (More information on that can be found here: https://github.com/derekantrican/SalesMap/wiki/Customizing-the-Off-SMR-Email-Body)
-- {V} button: When clicked, will show an overview of the variables that can be used in an Off SMR canned email (More information on that can be found here: https://github.com/derekantrican/SalesMap/wiki/Customizing-the-Off-SMR-Email-Body)
+- `{V}` button: When clicked, will show an overview of the variables that can be used in an Off SMR canned email (More information on that can be found here: https://github.com/derekantrican/SalesMap/wiki/Customizing-the-Off-SMR-Email-Body)
 - Bugs/Feature Requests/Wiki link: When clicked will direct you to https://github.com/derekantrican/SalesMap/issues/
 - Check for Update link: When clicked will check the version of the program you're running against the most recent release (located at https://github.com/derekantrican/SalesMap/releases)
 - Check for update on startup? checkbox: When checked, the program will check for a new update every time it is started. If there is an update available, a dialog box will pop up notifying you.
