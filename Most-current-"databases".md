@@ -17,7 +17,7 @@ Region Database:
     (DE) Delaware,0,NE
     (FL) Florida,0,SE
     (GA) Georgia,0,SE
-    (HI) Hawaii,0,
+    (HI) Hawaii,0,HI
     (ID) Idaho,0,NW
     (IL) Illinois,0,N&ST
     (IN) Indiana,1,GL
@@ -82,7 +82,7 @@ SalesReps:
     Jennifer Gallagher,jennifer.gallagher@sigmanest.com,847-420-7235,TX (S),RSR
     Joaquin Gonzales,joaquin.gonzales@sigmanest.com,513-507-7631,CA (N):NV (N),RSR
     Andrew Hood,andrew.hood@sigmanest.com,513-415-9764,WI:MI (UP),RSR
-    Dan Jacobs,dan.jacobs@sigmanest.com,513-674-2141,HI,VP
+    Dan Jacobs,dan.jacobs@sigmanest.com,513-674-2141,HI,VP:HI
     Larsen Kjellman,larsen.kjellman@sigmanest.com,513-218-3570,DE:MD:WV:VA,RSR
     Scott Lindley,scott.lindley@sigmanest.com,513-309-1394,OR:ID:UT:CO:WY,RSR
     Ryan Lustig,ryan.lustig@sigmanest.com,513-508-4271,ME:VT:NH:MA:CT:RI:NY:PA:NJ,RSM:NE,RSR
