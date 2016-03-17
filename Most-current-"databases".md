@@ -4,7 +4,7 @@ Because the list of sales representatives and their responsible regions changes 
 
 Region Database:
 
-    ,
+    ,,
     (AB) Alberta,0,NW
     (AL) Alabama,0,SE
     (AK) Alaska,0,NW
@@ -71,7 +71,7 @@ Region Database:
 
 SalesReps:
 
-    ,,,
+    ,,,,
     Brian Blair,brianb@sigmanest.com,513-314-7422,BC:AB:WA:MT:AK,RSM:NW
     Arie Brown,arieb@sigmanest.com,513-335-7432,GA:LA:TN:AL:MS,RSM:SE
     Matt Brubaker,mattb@sigmanest.com,513-532-3544,IN (N):OH (N),RSM:GL
