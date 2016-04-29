@@ -80,8 +80,6 @@ SalesReps:
     Jim Elmore,jim.elmore@sigmanest.com,513-214-9269,CA (S):NV(S):AZ,RSR:SW
     Faber Fields,faber.fields@sigmanest.com,513-430-2973,IN (S),RSR:GL
     Joaquin Gonzales,joaquin.gonzales@sigmanest.com,513-507-7631,CA (N):NV (N),RSR:NW
-    Andrew Hood,andrew.hood@sigmanest.com,513-415-9764,WI:MI (UP),RSR:N&ST
-    Dan Jacobs,dan.jacobs@sigmanest.com,513-674-2141,HI,VP:HI
     Larsen Kjellman,larsen.kjellman@sigmanest.com,513-218-3570,DE:MD:WV:VA,RSR:NE
     Scott Lindley,scott.lindley@sigmanest.com,513-309-1394,OR:ID:UT:CO:WY,RSR:NW
     Ryan Lustig,ryan.lustig@sigmanest.com,513-508-4271,ME:VT:NH:MA:CT:RI:NY:PA:NJ,RSM:NE
@@ -91,7 +89,8 @@ SalesReps:
     Sylvain Robidoux,sylvain.robidoux@sigmanest.com,438-401-8686,QC:NB:NS:PE:NL,RSR:CND
     Dave Shifo,david.shifo@sigmanest.com,513-316-4791,IA,RSR:N&ST
     Scott Taylor,scott.taylor@sigmanest.com,513-218-9883,NC:SC,RSR:SE
-    Steve Ties,steve.ties@sigmanest.com,513-214-9831,ND:SD:NE:OK:AR:NM:MN,RSM:N&ST
+    Jandre TerreBlanche,jandre.terreblanche@sigmanest.com,513-595-2025,HI,VP:HI
+    Steve Ties,steve.ties@sigmanest.com,513-214-9831,WI:MI (UP):ND:SD:NE:OK:AR:NM:MN,RSM:N&ST
     Charlie Vanderzwaag,charlie.vanderzwaag@sigmanest.com,226-971-1093,ON (S),RSR:CND
     Schalk van Niekerk,schalk.vanniekerk@sigmanest.com,513-317-7293,IL,RSR:N&ST
     Brian Warburton,brian.warburton@sigmanest.com,513-903-7485,TX (N),RSR:N&ST
