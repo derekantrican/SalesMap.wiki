@@ -2,7 +2,7 @@
 
 ######When you start the program, you will be presented with this screen:
 
-![Main Screen](https://i.imgur.com/S7d4oOg.png)
+![Main Screen](http://i.imgur.com/vS6AkT4.png)
 
 *An overview of the buttons on the above screen:*
 - Gear icon: Opens the settings dialog for the program (this is covered below in this article)
