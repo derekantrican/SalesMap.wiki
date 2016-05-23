@@ -14,13 +14,15 @@
 
 ######Settings dialog:
 
-![Settings Dialog](https://i.imgur.com/vv0YDJA.png)
+![Settings Dialog](http://i.imgur.com/XRAcS38.png)
 
 *An overview of the buttons on the above screen:*
 - Map File Location textbox: Defines the location of the salesmap file (the location accessed when the Map icon is clicked on the main screen)
-- Edit Off SMR Email textbox: When clicked, this button will pull in the currently-used canned response email body for Off SMR emails. (More information on that can be found here: https://github.com/derekantrican/SalesMap/wiki/Customizing-the-Off-SMR-Email-Body)
+- Edit Off SMR Email Body/Signature: These tabs allow you to edit the canned response for Off SMR emails sent via this program (Body, Subject, and Signature are edited separately). (More information on that can be found here: https://github.com/derekantrican/SalesMap/wiki/Customizing-the-Off-SMR-Email-Body)
 - `{V}` button: When clicked, will show an overview of the variables that can be used in an Off SMR canned email (More information on that can be found here: https://github.com/derekantrican/SalesMap/wiki/Customizing-the-Off-SMR-Email-Body)
+- Magnifying Glass/Preview button: This will compose a "test email" for the purposes of previewing how your emails will look. It will open an Outlook compose window.
 - Bugs/Feature Requests/Wiki link: When clicked will direct you to https://github.com/derekantrican/SalesMap/issues/
 - Check for Update link: When clicked will check the version of the program you're running against the most recent release (located at https://github.com/derekantrican/SalesMap/releases)
 - Check for update on startup? checkbox: When checked, the program will check for a new update every time it is started. If there is an update to the database files, those will be updated automatically. If there is an update to the whole program available, a dialog box will pop up notifying you.
+- Send log file to developer? checkbox: When checked, the program will send a current copy of the log file to the developer when the program closes. These can be very helpful if you run into any bugs or other issues with the program (if you are worried about privacy issues, you can uncheck this box.)
 - Save button: will save any changes made while on this screen
