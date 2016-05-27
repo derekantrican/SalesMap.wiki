@@ -23,6 +23,6 @@
 - Magnifying Glass/Preview button: This will compose a "test email" for the purposes of previewing how your emails will look. It will open an Outlook compose window.
 - Bugs/Feature Requests/Wiki link: When clicked will direct you to https://github.com/derekantrican/SalesMap/issues/
 - Check for Update link: When clicked will check the version of the program you're running against the most recent release (located at https://github.com/derekantrican/SalesMap/releases)
-- Check for update on startup? checkbox: When checked, the program will check for a new update every time it is started. If there is an update to the database files, those will be updated automatically. If there is an update to the whole program available, a dialog box will pop up notifying you.
+- Check for update on startup? checkbox: When checked, the program will check for a new update every time it is started. If there is an update to the whole program available, a dialog box will pop up notifying you.
 - Send log file to developer? checkbox: When checked, the program will send a current copy of the log file to the developer when the program closes. These can be very helpful if you run into any bugs or other issues with the program (if you are worried about privacy issues, you can uncheck this box.)
 - Save button: will save any changes made while on this screen
