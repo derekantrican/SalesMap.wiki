@@ -158,3 +158,48 @@
     Vietnam,0,SouthernAsia
     WalesAfghanistan,0,Europe&MiddleEast
     Yemen,0,Europe&MiddleEast
+
+
+    Brian Blair,brian.blair@sigmanest.com,513-314-7422,BC:AB:WA:MT:AK,RSM:NW
+    Justin Brewer,justin.brewer@sigmanest.com,513-314-8381,VA:WV:DE:MD:PA,RSR:NE
+    Arie Brown,arie.brown@sigmanest.com,513-335-7432,GA:LA:TN:AL:MS:NC:SC,RSM:SE
+    Matt Brubaker,matt.brubaker@sigmanest.com,513-532-3544,IN (N):OH (N),RSM:GL
+    Jason DeGraeve,jason.degraeve@sigmanest.com,519-831-5774,ON (N):SK:NT:YT:NU,RSM:CND
+    Donnie Dugger,donnie.dugger@sigmanest.com,816-454-0600,KS:MO,RSR:N&ST
+    Jim Elmore,jim.elmore@sigmanest.com,513-214-9269,CA (S):NV(S):AZ,RSR:SW
+    Faber Fields,faber.fields@sigmanest.com,513-430-2973,IN (S),RSR:GL
+    Joaquin Gonzales,joaquin.gonzales@sigmanest.com,513-507-7631,CA (N):NV (N),RSR:NW
+    Scott Lindley,scott.lindley@sigmanest.com,513-309-1394,OR:ID:UT:CO:WY,RSR:NW
+    Ryan Lustig,ryan.lustig@sigmanest.com,513-508-4271,ME:VT:NH:MA:CT:RI:NY:NJ,RSM:NE
+    Mike Mizak,mike.mizak@sigmanest.com,204-293-9418,MB,RSR:CND
+    Albert Otto,albert.otto@sigmanest.com,513-288-2262,MI (S),RSR:GL
+    Jonathan Padial,jonathan.padial@sigmanest.com,513-551-7212,KY:OH (S),RSR:GL
+    Sylvain Robidoux,sylvain.robidoux@sigmanest.com,438-401-8686,QC:NB:NS:PE:NL,RSR:CND
+    Dave Shifo,david.shifo@sigmanest.com,513-316-4791,IA,RSR:N&ST
+    Jandre TerreBlanche,jandre.terreblanche@sigmanest.com,513-595-2025,HI,RSM:Korea
+    Steve Ties,steve.ties@sigmanest.com,513-214-9831,WI:MI (UP):ND:SD:NE:OK:AR:NM:MN,RSM:N&ST
+    Charlie Vanderzwaag,charlie.vanderzwaag@sigmanest.com,226-971-1093,ON (S),RSR:CND
+    Schalk van Niekerk,schalk.vanniekerk@sigmanest.com,513-317-7293,IL,RSR:N&ST
+    Brian Warburton,brian.warburton@sigmanest.com,513-903-7485,TX (N),RSR:N&ST
+    Ethan Wyckoff,ethan.wyckoff@sigmanest.com,513-418-1755,FL,RSR:SE
+    Chris Cooper,chris.cooper@sigmanest.com,,,RSM:Europe&MiddleEast
+    Christoph Weber,christoph.weber@sigmanest.com,,,RSM:Germany&Netherlands
+    Valter Bonelli,valter.bonelli@sigmanest.com,513-338-8149,,RSM:Italy
+    Joe Keblesh,joe.keblesh@sigmanest.com,513-322-1646,,RSM:SouthernAsia-RSM:Aus&NewZealand
+    Fernando Jank,fernando.jank@sigmanest.com,,Argentina:Belize:Brazil:Bolivia:Columbia:Chili:Ecuador:Fr Guiana:Guatemala:Guyana:Paraguay:Peru:Suriname:Uruguay:Venezuela,
+    William Haggon,william.haggon@sigmanest.com,,Albania:Austria:Belarus:Bosnia:Bulgaria:Croatia:Czech Rep:Denmark:England:Estonia:Finland:Greece:Hungary:Iceland:Ireland:Latvia:Liechtenstein:Lithuania:Macedonia:Moldova:Montenegro:Norway:Romania:Russia:Scandinavia:Scottland:SebiaSlovenia:Sweden:Switzerland:UK:Ukraine:WalesAfghanistan:Bahrain:Iran:Israel:Jordan:Kyrgyzstan:Kuwait:Lebanon:Oman:Pakistan:Palestine:Qatar:Saudi Arabia:Syria:Tajikistan:Turkey:Turkmenistan:United Arab Emirates (UAE):Uzbekistan:Yemen,RSR:Europe&MiddleEast
+    Gonzalo Ruiz,gonzalo.ruiz@sigmanest.com,,Portugal:Spain,RSR:Europe&MiddleEast
+    Stigo  (Reseller),biuro@stigo.com.pl,,Poland,RSR:Europe&MiddleEast
+    Peter van Trappen,peter.vantrappen@sigmanest.com,,Netherlands:Belgium:Benelux:Luxembourg,RSR:Germany&Netherlands
+    Alexander Kuhn,alexander.kuehn@sigmanest.com,,Germany (N),RSR:Germany&Netherlands
+    Sven Waldlhier,sven.waldhier@sigmanest.com,,Germany (S),RSR:Germany&Netherlands
+    Massimo Corvi,massimo.corvi@sigmanest.com,,Italy,RSR:Italy
+    Hannes Pretorius,hannes@mecad.co.za,,Sub-Sharan Africa:South Africa,
+    Laurent Delemme,laurent.delemme@sigmanest.com,,Algeria:Egypt:Morocco:Northern Africa:Tunisia:France,
+    John Salisbury,john.salisbury@sigmanest.com,,Australia (S),RSR:Aus&NewZealand
+    Neill Kapp,neill.kapp@sigmanest.com,,Australia (N),RSR:Aus&NewZealand
+    Glen Gray (Reseller),glen@kerf.co.nz,,New Zealand,RSR:Aus&NewZealand
+    Veil Ge,veil.ge@sigmanest.com,,China:Indonesia:Malaysia:Taiwan:Thailand:Vietnam,RSR:SouthernAsia
+    Mahesh Khandale,mahesh.khandale@sigmanest.com,,India:Bangladesh:Gulf Countries:Lebanon,
+    Han-Joo Kim,hanjoo.kim@sigmanest.com,,Korea,RSR:Korea
+    Hideki Chiba,hideki.chiba@sigmanest.com,,Japan,
