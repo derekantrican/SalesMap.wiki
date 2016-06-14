@@ -1,5 +1,6 @@
 International Region Database:
 
+    ,,
     (AB) Alberta,0,NW
     (AK) Alaska,0,NW
     (AL) Alabama,0,SE
@@ -164,6 +165,7 @@ International Region Database:
 
 International SalesReps Database:
 
+    ,,,
     Brian Blair,brian.blair@sigmanest.com,513-314-7422,BC:AB:WA:MT:AK,RSM:NW
     Justin Brewer,justin.brewer@sigmanest.com,513-314-8381,VA:WV:DE:MD:PA,RSR:NE
     Arie Brown,arie.brown@sigmanest.com,513-335-7432,GA:LA:TN:AL:MS:NC:SC,RSM:SE
