@@ -158,7 +158,8 @@ International Region Database:
     Uzbekistan,0,Europe&MiddleEast
     Venezuela,0,
     Vietnam,0,SouthernAsia
-    WalesAfghanistan,0,Europe&MiddleEast
+    Wales,0,Europe&MiddleEast
+    Afghanistan,0,Europe&MiddleEast
     Yemen,0,Europe&MiddleEast
 
 International SalesReps Database:
