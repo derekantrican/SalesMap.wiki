@@ -29,7 +29,7 @@ Region Database:
     (MA) Massachusetts,0,NE
     (MB) Manitoba,0,CND
     (MD) Maryland,0,NE
-    (MI) Michigan,1,N&ST:GL
+    (MI) Michigan,1,GL
     (MN) Minnesota,0,N&ST
     (MS) Mississippi,0,SE
     (MO) Missouri,0,N&ST
