@@ -65,6 +65,7 @@ International Region Database:
     (YT) Yukon,0,CND
     Albania,0,Europe&MiddleEast
     Algeria,0,
+    Afghanistan,0,Europe&MiddleEast
     Argentina,0,
     Australia,1,Aus&NewZealand
     Austria,0,Europe&MiddleEast
@@ -159,7 +160,6 @@ International Region Database:
     Venezuela,0,
     Vietnam,0,SouthernAsia
     Wales,0,Europe&MiddleEast
-    Afghanistan,0,Europe&MiddleEast
     Yemen,0,Europe&MiddleEast
 
 International SalesReps Database:
