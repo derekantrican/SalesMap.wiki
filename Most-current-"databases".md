@@ -36,7 +36,7 @@ Region Database:
     (MT) Montana,0,NW
     (NB) New Brunswick,0,CND
     (NE) Nebraska,0,N&ST
-    (NV) Nevada,1,NW:SW
+    (NV) Nevada,1,NW
     (NH) New Hampshire,0,NE
     (NJ) New Jersey,0,NE
     (NL) Newfoundland and Labrador,0,CND
