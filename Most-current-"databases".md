@@ -11,7 +11,7 @@ Region Database:
     (AZ) Arizona,0,SW
     (AR) Arkansas,0,N&ST
     (BC) British Columbia,0,NW
-    (CA) California,1,NW:SW
+    (CA) California,1,NW
     (CO) Colorado,0,NW
     (CT) Connecticut,0,NE
     (DE) Delaware,0,NE
