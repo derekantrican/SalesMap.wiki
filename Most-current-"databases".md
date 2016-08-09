@@ -74,13 +74,15 @@ SalesReps:
     ,,,,
     Brian Blair,brian.blair@sigmanest.com,513-314-7422,BC:AB:WA:MT:AK,RSM:NW
     Justin Brewer,justin.brewer@sigmanest.com,513-314-8381,VA:WV:DE:MD:PA,RSR:NE
-    Arie Brown,arie.brown@sigmanest.com,513-335-7432,GA:LA:TN:AL:MS:NC:SC,RSM:SE
+    Arie Brown,arie.brown@sigmanest.com,513-335-7432,GA:TN,RSM:SE
     Matt Brubaker,matt.brubaker@sigmanest.com,513-532-3544,IN (N):OH (N),RSM:GL
     Jason DeGraeve,jason.degraeve@sigmanest.com,519-831-5774,ON (N):SK:NT:YT:NU,RSM:CND
     Donnie Dugger,donnie.dugger@sigmanest.com,816-454-0600,KS:MO,RSR:N&ST
     Jim Elmore,jim.elmore@sigmanest.com,513-214-9269,CA (S):NV(S):AZ,RSR:SW
     Faber Fields,faber.fields@sigmanest.com,513-430-2973,IN (S),RSR:GL
+    John Frick,john.frick@sigmanest.com,518-227-9149,,RSR:NE
     Joaquin Gonzales,joaquin.gonzales@sigmanest.com,513-507-7631,CA (N):NV (N),RSR:NW
+    Anthony Johnson,anthony.johnson@sigmanest.com,,AL:MS:LA,RSR:SE
     Scott Lindley,scott.lindley@sigmanest.com,513-309-1394,OR:ID:UT:CO:WY,RSR:NW
     Ryan Lustig,ryan.lustig@sigmanest.com,513-508-4271,ME:VT:NH:MA:CT:RI:NY:NJ,RSM:NE
     Mike Mizak,mike.mizak@sigmanest.com,204-293-9418,MB,RSR:CND
@@ -89,8 +91,8 @@ SalesReps:
     Sylvain Robidoux,sylvain.robidoux@sigmanest.com,438-401-8686,QC:NB:NS:PE:NL,RSR:CND
     Dave Shifo,david.shifo@sigmanest.com,513-316-4791,IA,RSR:N&ST
     Jandre TerreBlanche,jandre.terreblanche@sigmanest.com,513-595-2025,HI,VP:HI
-    Steve Ties,steve.ties@sigmanest.com,513-214-9831,WI:MI (UP):ND:SD:NE:OK:AR:NM:MN,RSM:N&ST
+    Steve Ties,steve.ties@sigmanest.com,513-214-9831,WI:MI (UP):ND:SD:NE:OK:AR:NM:MN:TX,RSM:N&ST
+    Trey Tucker,trey.tucker@sigmanest.com,513-218-9883,NC:SC,RSR:SE
     Charlie Vanderzwaag,charlie.vanderzwaag@sigmanest.com,226-971-1093,ON (S),RSR:CND
     Schalk van Niekerk,schalk.vanniekerk@sigmanest.com,513-317-7293,IL,RSR:N&ST
-    Brian Warburton,brian.warburton@sigmanest.com,513-903-7485,TX (N),RSR:N&ST
     Ethan Wyckoff,ethan.wyckoff@sigmanest.com,513-418-1755,FL,RSR:SE
