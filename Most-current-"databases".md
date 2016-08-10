@@ -80,11 +80,11 @@ SalesReps:
     Donnie Dugger,donnie.dugger@sigmanest.com,816-454-0600,KS:MO,RSR:N&ST
     Jim Elmore,jim.elmore@sigmanest.com,513-214-9269,CA (S):NV(S):AZ,RSR:SW
     Faber Fields,faber.fields@sigmanest.com,513-430-2973,IN (S),RSR:GL
-    John Frick,john.frick@sigmanest.com,518-227-9149,,RSR:NE
+    John Frick,john.frick@sigmanest.com,518-227-9149,ME:VT:NH:MA:CT:RI:NY:NJ,RSR:NE
     Joaquin Gonzales,joaquin.gonzales@sigmanest.com,513-507-7631,CA (N):NV (N),RSR:NW
     Anthony Johnson,anthony.johnson@sigmanest.com,,AL:MS:LA,RSR:SE
     Scott Lindley,scott.lindley@sigmanest.com,513-309-1394,OR:ID:UT:CO:WY,RSR:NW
-    Ryan Lustig,ryan.lustig@sigmanest.com,513-508-4271,ME:VT:NH:MA:CT:RI:NY:NJ,RSM:NE
+    Ryan Lustig,ryan.lustig@sigmanest.com,513-508-4271,,RSM:NE
     Mike Mizak,mike.mizak@sigmanest.com,204-293-9418,MB,RSR:CND
     Albert Otto,albert.otto@sigmanest.com,513-288-2262,MI (S),RSR:GL
     Jonathan Padial,jonathan.padial@sigmanest.com,513-551-7212,KY:OH (S),RSR:GL
