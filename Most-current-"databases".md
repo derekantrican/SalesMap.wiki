@@ -76,7 +76,7 @@ SalesReps:
     Justin Brewer,justin.brewer@sigmanest.com,513-314-8381,VA:WV:DE:MD:PA,RSR:NE
     Arie Brown,arie.brown@sigmanest.com,513-335-7432,GA:TN,RSM:SE
     Matt Brubaker,matt.brubaker@sigmanest.com,513-532-3544,IN (N):OH (N),RSM:GL
-    Jason DeGraeve,jason.degraeve@sigmanest.com,519-831-5774,ON (N):SK:NT:YT:NU,RSM:CND
+    Jason DeGraeve,jason.degraeve@sigmanest.com,519-831-5774,ON (N):SK:NT:YT:NU:MB,RSM:CND
     Donnie Dugger,donnie.dugger@sigmanest.com,816-454-0600,KS:MO,RSR:N&ST
     Jim Elmore,jim.elmore@sigmanest.com,513-214-9269,CA (S):NV(S):AZ,RSR:SW
     Faber Fields,faber.fields@sigmanest.com,513-430-2973,IN (S),RSR:GL
@@ -85,7 +85,6 @@ SalesReps:
     Anthony Johnson,anthony.johnson@sigmanest.com,,AL:MS:LA,RSR:SE
     Scott Lindley,scott.lindley@sigmanest.com,513-309-1394,OR:ID:UT:CO:WY,RSR:NW
     Ryan Lustig,ryan.lustig@sigmanest.com,513-508-4271,,RSM:NE
-    Mike Mizak,mike.mizak@sigmanest.com,204-293-9418,MB,RSR:CND
     Albert Otto,albert.otto@sigmanest.com,513-288-2262,MI (S),RSR:GL
     Jonathan Padial,jonathan.padial@sigmanest.com,513-551-7212,KY:OH (S),RSR:GL
     Sylvain Robidoux,sylvain.robidoux@sigmanest.com,438-401-8686,QC:NB:NS:PE:NL,RSR:CND
