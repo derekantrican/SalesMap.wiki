@@ -87,10 +87,11 @@ SalesReps:
     Ryan Lustig,ryan.lustig@sigmanest.com,513-508-4271,,RSM:NE
     Albert Otto,albert.otto@sigmanest.com,513-288-2262,MI (S),RSR:GL
     Jonathan Padial,jonathan.padial@sigmanest.com,513-551-7212,KY:OH (S),RSR:GL
+    Brad Phillips,brad.phillips@sigmanest.com,414-255-6628,WI,RSR:N&ST
     Sylvain Robidoux,sylvain.robidoux@sigmanest.com,438-401-8686,QC:NB:NS:PE:NL,RSR:CND
     Dave Shifo,david.shifo@sigmanest.com,513-316-4791,IA,RSR:N&ST
     Jandre TerreBlanche,jandre.terreblanche@sigmanest.com,513-595-2025,HI,VP:HI
-    Steve Ties,steve.ties@sigmanest.com,513-214-9831,WI:MI (UP):ND:SD:NE:OK:AR:NM:MN:TX,RSM:N&ST
+    Steve Ties,steve.ties@sigmanest.com,513-214-9831,MI (UP):ND:SD:NE:OK:AR:NM:MN:TX,RSM:N&ST
     Trey Tucker,trey.tucker@sigmanest.com,513-218-9883,NC:SC,RSR:SE
     Charlie Vanderzwaag,charlie.vanderzwaag@sigmanest.com,226-971-1093,ON (S),RSR:CND
     Schalk van Niekerk,schalk.vanniekerk@sigmanest.com,513-317-7293,IL,RSR:N&ST
