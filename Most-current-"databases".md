@@ -82,7 +82,7 @@ SalesReps:
     Faber Fields,faber.fields@sigmanest.com,513-430-2973,IN (S),RSR:GL
     John Frick,john.frick@sigmanest.com,518-227-9149,ME:VT:NH:MA:CT:RI:NY:NJ,RSR:NE
     Joaquin Gonzales,joaquin.gonzales@sigmanest.com,513-507-7631,CA (N):NV (N),RSR:NW
-    Anthony Johnson,anthony.johnson@sigmanest.com,,AL:MS:LA,RSR:SE
+    Anthony Johnson,anthony.johnson@sigmanest.com,513-250-7980,AL:MS:LA,RSR:SE
     Scott Lindley,scott.lindley@sigmanest.com,513-309-1394,OR:ID:UT:CO:WY,RSR:NW
     Ryan Lustig,ryan.lustig@sigmanest.com,513-508-4271,,RSM:NE
     Albert Otto,albert.otto@sigmanest.com,513-288-2262,MI (S),RSR:GL
