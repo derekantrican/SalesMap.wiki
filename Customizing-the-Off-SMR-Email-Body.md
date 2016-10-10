@@ -2,6 +2,8 @@ Introduced into v2.0 was the ability to send an "Off SMR" email to the customer 
 
 In order to customize the email body that is sent out, click the settings button (the gear in the top right) and click "Edit Off SMR Email". The email body that will be used will populate in the textbox. Customize it however you like.
 
+![Settings Dialog](http://i.imgur.com/E7l9QI5.png)
+
 *NOTE: Keep in mind that the Off SMR Body and Off SMR Signature are in HTML*
 
 The big advantage with being able to edit the email body here is that you can use variables. Wherever you place these in the email body, they will be replaced with the value when the Off SMR button is clicked. The available variables are as follows:
