@@ -14,7 +14,7 @@
 - Sales Rep Name dropdown: Allows you to search by sales rep name (RESULT: will show that sales rep's contact info, their responsible regions, and a picture of them)
 - (Sorting buttons for both the lists give you a couple different sorting options)
 
-######Settings dialog:
+###### Settings dialog:
 
 ![Settings Dialog](http://i.imgur.com/fgHoTNA.png)
 
