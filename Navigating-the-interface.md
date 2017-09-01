@@ -1,6 +1,6 @@
-####Here is a in-depth document on navigating the interface of SalesMap.
+#### Here is a in-depth document on navigating the interface of SalesMap.
 
-######When you start the program, you will be presented with this screen:
+###### When you start the program, you will be presented with this screen:
 
 ![Main Screen](http://i.imgur.com/T5n21cZ.png)
 
